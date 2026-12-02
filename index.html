@@ -16,7 +16,6 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:"Work Sans",system-ui,sans-serif;color:var(--text);background:var(--paper);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;color:var(--ink);line-height:1.12}
-  em{font-family:"Libre Caslon Text",Georgia,serif;font-style:italic}
   a{color:var(--copper);text-underline-offset:3px}
   .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 
@@ -31,7 +30,6 @@
   .hero{padding:64px 0 92px}
   .hero .wrap{max-width:1120px}
   .hero h1{font-size:clamp(42px,5.8vw,76px);letter-spacing:-.015em;max-width:880px}
-  .hero h1 em{color:var(--teal)}
   .hero p{font-size:19px;color:var(--muted);max-width:580px;margin-top:28px}
   .hero .mark{justify-self:end;width:min(250px,100%)}
   .status{display:block;margin-top:30px;font-size:14px;color:var(--muted)}
@@ -51,7 +49,7 @@
   .stages{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:52px;border-top:2px solid var(--copper)}
   .stages li{padding:22px 18px 0 0;position:relative}
   .stages li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid var(--copper)}
-  .stages .n{font-family:"Libre Caslon Text",serif;font-style:italic;color:var(--copper);font-size:15px}
+  .stages .n{color:var(--copper);font-size:13px;font-weight:600;letter-spacing:.04em}
   .stages h3{color:var(--paper);font-size:26px;margin:2px 0 10px}
   .stages p{color:#D5DFDF;font-size:15px;line-height:1.55}
   .stages .roles{display:block;margin-top:12px;color:var(--mist);font-size:13px;line-height:1.5}
@@ -124,10 +122,10 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Every product on the shelf started as a <em>molecule in a lab.</em></h1>
-      <p>The Cosmetics Research &amp; Entrepreneurship Society is a pre-professional group at Brown for students who want to work in the personal care industry, in the lab, in the boardroom, or between the two. We follow products from raw material to launch: sourcing, ingredient design, formulation, safety and regulation, branding, and building the business.</p>
+      <h1>Cosmetics Research &amp; Entrepreneurship Society</h1>
+      <p>The Cosmetics Research &amp; Entrepreneurship Society is a pre-professional student group at Brown for people interested in careers in the cosmetics and personal care industry, on the science side, the business side, or both. We study how a product is developed and launched: sourcing raw materials, designing ingredients, formulating, testing for safety, meeting regulations, branding, and building the company that sells it.</p>
       <a class="button" href="https://docs.google.com/forms/d/12F9UNNSAqfyxcMwoTaYHP5E9WoDjEUcKrsQsj_IZaCM/viewform" target="_blank" rel="noopener">Join CoRES</a>
-      <a class="textlink" href="#pipeline">How a product gets made</a>
+      <a class="textlink" href="#pipeline">Read about the product pipeline</a>
       <span class="status">New for spring 2027. We have applied for UCS recognition.</span>
     </div>
   </div>
@@ -135,26 +133,26 @@
 
 <section id="pipeline">
   <div class="wrap">
-    <h2>From raw material to retail</h2>
-    <p class="intro">A moisturizer or shampoo passes through six kinds of work before anyone buys it. Each one is a career, and CoRES covers all of them.</p>
+    <h2>How a personal care product is made</h2>
+    <p class="intro">A moisturizer or shampoo goes through six stages of work before it reaches a store. Each stage has its own jobs, and our programs cover all six.</p>
     <ol class="stages">
-      <li><span class="n">one</span><h3>Source</h3><p>Finding and securing raw materials: plant extracts, minerals, bio-based and synthetic feedstocks, and the cost and sustainability trade-offs between them.</p><span class="roles">Sourcing, procurement, supply chain</span></li>
-      <li><span class="n">two</span><h3>Design</h3><p>Inventing new ingredients through molecule and polymer design, biotechnology, and green chemistry, then protecting them with patents.</p><span class="roles">Synthetic chemistry, ingredient R&amp;D</span></li>
-      <li><span class="n">three</span><h3>Formulate</h3><p>Combining ingredients into a product that is stable, effective, and pleasant to use, and that holds up inside its packaging.</p><span class="roles">Formulation chemistry, product development</span></li>
-      <li><span class="n">four</span><h3>Prove</h3><p>Safety assessment, efficacy testing, claim substantiation, and meeting the rules in each market, from FDA requirements under MoCRA to the EU Cosmetics Regulation.</p><span class="roles">Toxicology, clinical testing, regulatory affairs</span></li>
-      <li><span class="n">five</span><h3>Brand</h3><p>Understanding consumers, positioning the product, designing packaging, and writing marketing that stays true to the science.</p><span class="roles">Brand management, marketing, consumer insights</span></li>
-      <li><span class="n">six</span><h3>Launch</h3><p>Business models, supplier and brand partnerships, licensing, intellectual property, and raising money to start a company.</p><span class="roles">Business development, technical sales, founders</span></li>
+      <li><span class="n">1</span><h3>Source</h3><p>Finding and securing raw materials: plant extracts, minerals, bio-based and synthetic feedstocks, and the cost and sustainability trade-offs between them.</p><span class="roles">Sourcing, procurement, supply chain</span></li>
+      <li><span class="n">2</span><h3>Design</h3><p>Inventing new ingredients through molecule and polymer design, biotechnology, and green chemistry, then protecting them with patents.</p><span class="roles">Synthetic chemistry, ingredient R&amp;D</span></li>
+      <li><span class="n">3</span><h3>Formulate</h3><p>Combining ingredients into a product that is stable, effective, and pleasant to use, and that holds up inside its packaging.</p><span class="roles">Formulation chemistry, product development</span></li>
+      <li><span class="n">4</span><h3>Prove</h3><p>Safety assessment, efficacy testing, claim substantiation, and meeting the rules in each market, from FDA requirements under MoCRA to the EU Cosmetics Regulation.</p><span class="roles">Toxicology, clinical testing, regulatory affairs</span></li>
+      <li><span class="n">5</span><h3>Brand</h3><p>Understanding consumers, positioning the product, designing packaging, and writing marketing that stays true to the science.</p><span class="roles">Brand management, marketing, consumer insights</span></li>
+      <li><span class="n">6</span><h3>Launch</h3><p>Business models, supplier and brand partnerships, licensing, intellectual property, and raising money to start a company.</p><span class="roles">Business development, technical sales, founders</span></li>
     </ol>
   </div>
 </section>
 
 <section id="sides">
   <div class="wrap split">
-    <h2>Two sides of one industry</h2>
+    <h2>Ingredient makers and brands</h2>
     <div class="body">
-      <p>Most people only see the brands. Behind them are ingredient manufacturers: companies that design and test new compounds, then work with brands to build products around them. A single launch can involve synthetic chemists, toxicologists, regulatory specialists, marketers, and dealmakers on both sides.</p>
-      <p>That makes this industry unusual. It needs scientists who understand the market and business people who understand the science. CoRES is built for both: chemistry, engineering, and biology students learning how products are sold, and economics and entrepreneurship students learning how they are made.</p>
-      <p>Sustainability and inclusion run through everything we do. We ask where materials come from, what happens after a product washes down the drain, and whether it was designed and tested for every skin tone and hair type.</p>
+      <p>Consumers usually see only the brand on the bottle. Many of the ingredients inside were developed by separate ingredient manufacturers, which design and test new compounds and then work with brands to build products around them. A single launch can involve chemists, toxicologists, regulatory specialists, marketers, and business development staff at both companies.</p>
+      <p>Because of this, the industry hires scientists who understand the market and business staff who understand the science. CoRES is set up for both groups. Chemistry, engineering, and biology students learn how products are sold, and economics and entrepreneurship students learn how they are made.</p>
+      <p>We also look at sustainability and inclusion in each project: where materials come from, what happens after a product washes down the drain, and whether it was designed and tested for different skin tones and hair types.</p>
     </div>
   </div>
 </section>
@@ -194,16 +192,17 @@
     <div>
       <div class="founders">
         <div><h3>Chigozie Manu</h3><p>President and cofounder, Class of 2027.5</p></div>
-        <div><h3>Eric von Albertini Mason</h3><p>Vice President and cofounder, Class of 2029</p></div>
+        <div><h3>Eric Mason</h3><p>Vice President and cofounder, Class of 2029</p></div>
+        <div><h3>Cohen Siwisa</h3><p>Vice President and cofounder, Class of 2029</p></div>
       </div>
-      <p style="color:var(--muted);max-width:640px">We are filling eight more board roles this spring: treasurer, secretary, outreach and partnerships, communications, research, innovation, marketing, and consumer insights. If one of those sounds like you, say so on the sign-up form.</p>
+      <p style="color:var(--muted);max-width:640px">We are filling eight more board roles this spring: treasurer, secretary, outreach and partnerships, communications, research, innovation, marketing, and consumer insights. You can note your interest in a role on the sign-up form.</p>
     </div>
   </div>
 </section>
 
 <section id="join">
   <div class="wrap">
-    <h2>Interested in the science, the business, or both?</h2>
+    <h2>Join CoRES</h2>
     <p>Any Brown undergraduate can join, in any concentration. There are no dues and no experience required. Fill out the form and we'll email you before our first meeting, or write to <a href="mailto:chigozie_manu@brown.edu">chigozie_manu@brown.edu</a>.</p>
     <a class="button" href="https://docs.google.com/forms/d/12F9UNNSAqfyxcMwoTaYHP5E9WoDjEUcKrsQsj_IZaCM/viewform" target="_blank" rel="noopener">Sign up</a>
   </div>
